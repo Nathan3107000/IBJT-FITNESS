@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBJFIT Academia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Poppins',sans-serif;background:#000;color:#fff}
+
+    header{position:fixed;width:100%;top:0;background:#000;padding:15px 30px;display:flex;justify-content:space-between;align-items:center;z-index:1000;border-bottom:1px solid #ff6a00}
+    header img{height:40px}
+    header a{color:#fff;text-decoration:none;margin-left:20px}
+
+    .hero{height:100vh;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center}
+    .hero h2{font-size:2.8rem;color:#ff6a00}
+
+    .btn{display:inline-block;margin-top:15px;padding:12px 25px;border-radius:8px;background:#ff6a00;color:#fff;text-decoration:none}
+
+    .section{padding:80px 20px;text-align:center}
+    .section h2{color:#ff6a00;margin-bottom:20px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .card{background:#111;padding:20px;border-radius:12px;border:1px solid #222}
+
+    .price{color:#ff6a00;font-size:1.8rem}
+
+    iframe{width:100%;height:300px;border:0;border-radius:12px}
+
+    form{display:flex;flex-direction:column;gap:10px;max-width:400px;margin:auto}
+    input{padding:10px;border-radius:6px;border:none}
+
+    footer{padding:20px;text-align:center;border-top:1px solid #ff6a00}
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="/mnt/data/download.jpg" alt="Logo IBJFIT">
+  <div>
+    <a href="#planos">Planos</a>
+    <a href="#contato">Contato</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Transforme seu corpo na IBJFIT</h2>
+    <a href="https://wa.me/5584981850424" class="btn">Começar Agora</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Modalidades</h2>
+  <div class="grid">
+    <div class="card"><h3>Musculação</h3><p>Ganho de massa e condicionamento.</p></div>
+    <div class="card"><h3>Muay Thai</h3><p>Resistência e queima calórica.</p></div>
+    <div class="card"><h3>FitDance</h3><p>Treino com diversão.</p></div>
+  </div>
+</section>
+
+<section class="section" id="planos">
+  <h2>Planos</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Mensal</h3>
+      <p class="price">R$ 80</p>
+      <a href="#pagamento" class="btn">Escolher Plano</a>
+    </div>
+    <div class="card">
+      <h3>Trimestral</h3>
+      <p class="price">R$ 230</p>
+      <a href="#pagamento" class="btn">Escolher Plano</a>
+    </div>
+    <div class="card">
+      <h3>Anual</h3>
+      <p class="price">R$ 900</p>
+      <a href="#pagamento" class="btn">Escolher Plano</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pagamento">
+  <h2>Formas de Pagamento</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Cartão de Crédito</h3>
+      <form>
+        <input type="text" placeholder="Nome no cartão">
+        <input type="text" placeholder="Número do cartão">
+        <input type="text" placeholder="Validade">
+        <input type="text" placeholder="CVV">
+        <button class="btn">Pagar</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Cartão de Débito</h3>
+      <form>
+        <input type="text" placeholder="Nome no cartão">
+        <input type="text" placeholder="Número do cartão">
+        <input type="text" placeholder="Validade">
+        <input type="text" placeholder="CVV">
+        <button class="btn">Pagar</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contato">
+  <h2>Localização</h2>
+  <iframe src="https://www.google.com/maps?q=Av.+dos+Expedicion%C3%A1rios,+435+Natal&output=embed"></iframe>
+</section>
+
+<footer>
+  <p>© 2026 IBJFIT Academia</p>
+</footer>
+
+</body>
+</html>
+
